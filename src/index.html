@@ -1,10 +1,14 @@
 <!DOCTYPE html>
 <html lang="fr-fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Concours de Patisserie</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script type="module" src="assets/main.js"></script>
 </head>
+
 <body>
     <div id="concours">
 
@@ -16,15 +20,48 @@
             </div>
         </header>
 
-        <main>
-            <!-- Votre code ici --> 
+        <main id="app">
+            <article id="carte_concours">
+                <section>
+                    <div class="div-titre">{{legende}}</div>
+                    <h1>Sweet Challenge : la créativité pâtissière à l'honneur</h1>
+                    <p>Organisé chaque année par l'association <strong>Les Toqués du Sucre</strong>, le concours réunit
+                        six pâtissiers amateurs passionnés. Chaque candidat présente une création originale devant un
+                        jury de quatre professionnels selon trois critères notés sur 20. </p>
+                </section>
+
+                <img class="image-titre" src="./data/header.jpg" alt="presentation concours patisserie">
+            </article>
+            <article id="produit" class="carte_produits">
+                <h2>Les six candidats et leurs créations</h2>
+                <p>Découvrez les six pâtissiers amateurs sélectionnés cette année et la pâtisserie <br>signature
+                    présentée au jury. </p>
+                <div id="carte_patisserie">
+                    <article v-for="carte in tabFiltre" keys="carte.candidate" class="card">
+                        <img :src="carte.image" :alt="carte.pastry">
+                        <div class="produit-info">
+                            <h3>{{carte.candidate}}</h3>
+                            <p>{{carte.pastry}}</p>
+                        </div>
+                    </article>
+                </div>
+            </article>
+            <article>
+                <table>
+                    
+
+                </table>
+
+            </article>
+
         </main>
 
         <footer>
-            <!-- Votre code ici --> 
+            <!-- Votre code ici -->
         </footer>
-        
+
 
     </div>
 </body>
+
 </html>
