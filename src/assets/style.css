@@ -1,0 +1,32 @@
+:root {
+    --body-bg: #F5F5F5;
+    --body-cl: #111111;
+    --light: #FFFFFF;
+    --light-outline: #488287;
+
+    --crm-primary: #1b296a;
+    --crm-secondary: #ed6840;
+    --crm-rf: #cf2d4f;
+    --crm-ofp: #7db9da;
+    --crm-services: #f6af2e;
+    --crm-mecenat: #488287;
+    --crm-error: #d32f2f;
+    --crm-warning: #e67e22;
+    --crm-info: #0288d1;
+    --crm-success: #2e7d32;
+
+    --font-display: "Arial", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--body-bg);
+    color: var(--body-cl);
+    font-family: var(--font-display);
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}

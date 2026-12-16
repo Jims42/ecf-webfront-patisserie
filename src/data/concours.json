@@ -1,0 +1,218 @@
+[
+    {
+        "candidate": "Camille Laurent",
+        "pastry": "Tartelette Yuzu & Meringue Croquante",
+        "jury": "Hélène Mercier",
+        "taste": 19,
+        "presentation": 18,
+        "originality": 19,
+        "image": "camille_laurent.jpg"
+    },
+    {
+        "candidate": "Camille Laurent",
+        "pastry": "Tartelette Yuzu & Meringue Croquante",
+        "jury": "Marc Delacroix",
+        "taste": 18,
+        "presentation": 18,
+        "originality": 19,
+        "image": "camille_laurent.jpg"
+    },
+    {
+        "candidate": "Camille Laurent",
+        "pastry": "Tartelette Yuzu & Meringue Croquante",
+        "jury": "Sofia Kaddour",
+        "taste": 19,
+        "presentation": 17,
+        "originality": 18,
+        "image": "camille_laurent.jpg"
+    },
+    {
+        "candidate": "Camille Laurent",
+        "pastry": "Tartelette Yuzu & Meringue Croquante",
+        "jury": "Antoine Girard",
+        "taste": 18,
+        "presentation": 18,
+        "originality": 19,
+        "image": "camille_laurent.jpg"
+    },
+    {
+        "candidate": "Lucas Bernard",
+        "pastry": "Paris-Brest Praliné Noisette",
+        "jury": "Hélène Mercier",
+        "taste": 18,
+        "presentation": 17,
+        "originality": 17,
+        "image": "lucas_bernard.jpg"
+    },
+    {
+        "candidate": "Lucas Bernard",
+        "pastry": "Paris-Brest Praliné Noisette",
+        "jury": "Marc Delacroix",
+        "taste": 18,
+        "presentation": 18,
+        "originality": 17,
+        "image": "lucas_bernard.jpg"
+    },
+    {
+        "candidate": "Lucas Bernard",
+        "pastry": "Paris-Brest Praliné Noisette",
+        "jury": "Sofia Kaddour",
+        "taste": 18,
+        "presentation": 17,
+        "originality": 16,
+        "image": "lucas_bernard.jpg"
+    },
+    {
+        "candidate": "Lucas Bernard",
+        "pastry": "Paris-Brest Praliné Noisette",
+        "jury": "Antoine Girard",
+        "taste": 18,
+        "presentation": 18,
+        "originality": 17,
+        "image": "lucas_bernard.jpg"
+    },
+    {
+        "candidate": "Inès Benali",
+        "pastry": "Entremet Framboise & Pistache",
+        "jury": "Hélène Mercier",
+        "taste": 17,
+        "presentation": 18,
+        "originality": 17,
+        "image": "ines_benali.jpg"
+    },
+    {
+        "candidate": "Inès Benali",
+        "pastry": "Entremet Framboise & Pistache",
+        "jury": "Marc Delacroix",
+        "taste": 17,
+        "presentation": 18,
+        "originality": 17,
+        "image": "ines_benali.jpg"
+    },
+    {
+        "candidate": "Inès Benali",
+        "pastry": "Entremet Framboise & Pistache",
+        "jury": "Sofia Kaddour",
+        "taste": 16,
+        "presentation": 18,
+        "originality": 17,
+        "image": "ines_benali.jpg"
+    },
+    {
+        "candidate": "Inès Benali",
+        "pastry": "Entremet Framboise & Pistache",
+        "jury": "Antoine Girard",
+        "taste": 17,
+        "presentation": 18,
+        "originality": 17,
+        "image": "ines_benali.jpg"
+    },
+    {
+        "candidate": "Théo Moreau",
+        "pastry": "Mille-Feuille Vanille Bourbon",
+        "jury": "Hélène Mercier",
+        "taste": 17,
+        "presentation": 17,
+        "originality": 16,
+        "image": "theo_moreau.jpg"
+    },
+    {
+        "candidate": "Théo Moreau",
+        "pastry": "Mille-Feuille Vanille Bourbon",
+        "jury": "Marc Delacroix",
+        "taste": 18,
+        "presentation": 16,
+        "originality": 16,
+        "image": "theo_moreau.jpg"
+    },
+    {
+        "candidate": "Théo Moreau",
+        "pastry": "Mille-Feuille Vanille Bourbon",
+        "jury": "Sofia Kaddour",
+        "taste": 17,
+        "presentation": 17,
+        "originality": 16,
+        "image": "theo_moreau.jpg"
+    },
+    {
+        "candidate": "Théo Moreau",
+        "pastry": "Mille-Feuille Vanille Bourbon",
+        "jury": "Antoine Girard",
+        "taste": 17,
+        "presentation": 16,
+        "originality": 16,
+        "image": "theo_moreau.jpg"
+    },
+    {
+        "candidate": "Chloé Petit",
+        "pastry": "Saint-Honoré Caramel Beurre Salé",
+        "jury": "Hélène Mercier",
+        "taste": 16,
+        "presentation": 17,
+        "originality": 16,
+        "image": "chloe_petit.jpg"
+    },
+    {
+        "candidate": "Chloé Petit",
+        "pastry": "Saint-Honoré Caramel Beurre Salé",
+        "jury": "Marc Delacroix",
+        "taste": 16,
+        "presentation": 17,
+        "originality": 16,
+        "image": "chloe_petit.jpg"
+    },
+    {
+        "candidate": "Chloé Petit",
+        "pastry": "Saint-Honoré Caramel Beurre Salé",
+        "jury": "Sofia Kaddour",
+        "taste": 16,
+        "presentation": 16,
+        "originality": 15,
+        "image": "chloe_petit.jpg"
+    },
+    {
+        "candidate": "Chloé Petit",
+        "pastry": "Saint-Honoré Caramel Beurre Salé",
+        "jury": "Antoine Girard",
+        "taste": 16,
+        "presentation": 17,
+        "originality": 16,
+        "image": "chloe_petit.jpg"
+    },
+    {
+        "candidate": "Hugo Lefèvre",
+        "pastry": "Forêt Noire Revisitée Griotte",
+        "jury": "Hélène Mercier",
+        "taste": 15,
+        "presentation": 16,
+        "originality": 16,
+        "image": "hugo_lefevre.jpg"
+    },
+    {
+        "candidate": "Hugo Lefèvre",
+        "pastry": "Forêt Noire Revisitée Griotte",
+        "jury": "Marc Delacroix",
+        "taste": 16,
+        "presentation": 16,
+        "originality": 16,
+        "image": "hugo_lefevre.jpg"
+    },
+    {
+        "candidate": "Hugo Lefèvre",
+        "pastry": "Forêt Noire Revisitée Griotte",
+        "jury": "Sofia Kaddour",
+        "taste": 15,
+        "presentation": 15,
+        "originality": 17,
+        "image": "hugo_lefevre.jpg"
+    },
+    {
+        "candidate": "Hugo Lefèvre",
+        "pastry": "Forêt Noire Revisitée Griotte",
+        "jury": "Antoine Girard",
+        "taste": 16,
+        "presentation": 16,
+        "originality": 16,
+        "image": "hugo_lefevre.jpg"
+    }
+]
