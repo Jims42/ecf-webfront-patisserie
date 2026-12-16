@@ -30,3 +30,46 @@ body {
     margin: 0;
     padding: 0;
 }
+
+a {
+    text-decoration: none;
+    color: var(--body-cl);
+}
+
+.container {
+    width: 1280px;
+    margin: auto;
+}
+
+.bg-light {
+    background-color: var(--light);
+}
+
+.top {
+    display: flex;
+    padding: 1rem 2rem;
+    align-items: center;
+    font-size: 1.2rem;
+    gap: .5rem;
+    border-bottom: 1px solid var(--crm-primary);
+}
+
+.top__title {
+    display: flex;
+    flex-direction: column;
+    gap: .1rem;
+    font-weight: bold;
+}
+
+.top__title a {
+    font-size: 1.3rem;
+}
+
+.top__title span {
+    font-size: .8rem;
+    word-spacing: .1rem;;
+}
+
+
+/* VOTRE CODE ICI */
+
